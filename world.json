@@ -1,0 +1,12 @@
+{
+  "era": 0,
+  "nations": [],
+  "cities": [],
+  "events": [
+    {
+      "id": 0,
+      "title": "Genesis",
+      "description": "The world is founded."
+    }
+  ]
+}
